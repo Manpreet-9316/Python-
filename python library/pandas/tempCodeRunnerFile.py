@@ -1,0 +1,1 @@
+data = df["Salary"] * .1
